@@ -109,7 +109,8 @@ $manifest = [ordered]@{
 }
 
 $LatestJsonPath = Join-Path $BundleDir "latest.json"
-$manifest | ConvertTo-Json -Depth 5 | Set-Content -Path $LatestJsonPath -Encoding UTF8
+$jsonText = $manifest | ConvertTo-Json -Depth 5
+[System.IO.File]::WriteAllText($LatestJsonPath, $jsonText, (New-Object System.Text.UTF8Encoding($false)))
 
 # Vérification rapide du JSON généré
 $parsed = Get-Content -Raw -Encoding UTF8 $LatestJsonPath | ConvertFrom-Json
