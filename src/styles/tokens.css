@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+/* ───────── 1. Steam Moderne (défaut) ───────── */
+:root,
+:root[data-theme="steam-deep"] {
+  color-scheme: dark;
+  --app-bg:
+    radial-gradient(ellipse 85% 42% at 50% -10%, rgba(26, 159, 255, 0.16), transparent 65%),
+    linear-gradient(180deg, #1b2838 0%, #171a21 44%, #12161d 100%);
+  --chrome-bg: #131820;
+  --chrome-border: rgba(102, 192, 244, 0.15);
+  --card-bg: linear-gradient(165deg, rgba(35, 51, 71, 0.84) 0%, rgba(22, 32, 46, 0.92) 100%);
+  --card-bg-solid: #1c2a3a;
+  --card-border: rgba(102, 192, 244, 0.14);
+  --card-hover-border: rgba(102, 192, 244, 0.36);
+  --surface-elevated: #223449;
+  --pill-bg: rgba(11, 16, 23, 0.62);
+  --pill-active: rgba(102, 192, 244, 0.18);
+  --text: #e6f1fa;
+  --text-muted: #90a0b0;
+  --accent: #66c0f4;
+  --accent-strong: #1a9fff;
+  --accent-fg: #07131e;
+  --accent-soft: rgba(102, 192, 244, 0.15);
+  --accent-glow: rgba(26, 159, 255, 0.36);
+  --solid-bg: #171a21;
+  --radius: 12px;
+  --shadow-card: 0 10px 24px -14px rgba(0, 0, 0, 0.65);
+}
+
+/* ───────── 2. Obsidian OLED ───────── */
+:root[data-theme="obsidian-oled"] {
+  color-scheme: dark;
+  --app-bg: #09090b;
+  --chrome-bg: #050507;
+  --chrome-border: #1e1e24;
+  --card-bg: #0e0e12;
+  --card-bg-solid: #0e0e12;
+  --card-border: #222229;
+  --card-hover-border: rgba(34, 211, 238, 0.42);
+  --surface-elevated: #15151b;
+  --pill-bg: #141419;
+  --pill-active: rgba(34, 211, 238, 0.15);
+  --text: #f4f4f5;
+  --text-muted: #848490;
+  --accent: #22d3ee;
+  --accent-strong: #06b6d4;
+  --accent-fg: #04151a;
+  --accent-soft: rgba(34, 211, 238, 0.13);
+  --accent-glow: rgba(34, 211, 238, 0.24);
+  --solid-bg: #09090b;
+  --radius: 8px;
+  --shadow-card: none;
+}
+
+/* ───────── 3. Frost Studio ───────── */
+:root[data-theme="frost-clean"] {
+  color-scheme: light;
+  --app-bg:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(79, 70, 229, 0.08), transparent 65%),
+    linear-gradient(180deg, #f1f5fb 0%, #e7eef7 100%);
+  --chrome-bg: rgba(248, 250, 254, 0.96);
+  --chrome-border: rgba(15, 23, 42, 0.09);
+  --card-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(249, 251, 254, 0.93) 100%);
+  --card-bg-solid: #ffffff;
+  --card-border: rgba(15, 23, 42, 0.09);
+  --card-hover-border: rgba(79, 70, 229, 0.34);
+  --surface-elevated: #ffffff;
+  --pill-bg: rgba(15, 23, 42, 0.055);
+  --pill-active: rgba(79, 70, 229, 0.12);
+  --text: #0f172a;
+  --text-muted: #526076;
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(79, 70, 229, 0.11);
+  --accent-glow: rgba(79, 70, 229, 0.22);
+  --solid-bg: #edf2f8;
+  --radius: 14px;
+  --shadow-card: 0 8px 22px -14px rgba(15, 23, 42, 0.18);
+}
+
+/* ───────── 4. Crimson Esport ───────── */
+:root[data-theme="crimson-esport"] {
+  color-scheme: dark;
+  --app-bg:
+    radial-gradient(ellipse 85% 42% at 50% -12%, rgba(244, 63, 94, 0.18), transparent 60%),
+    linear-gradient(180deg, #140e19 0%, #0d0b10 48%, #09070c 100%);
+  --chrome-bg: #0a080d;
+  --chrome-border: rgba(244, 63, 94, 0.2);
+  --card-bg: linear-gradient(165deg, rgba(26, 18, 32, 0.92) 0%, rgba(16, 11, 21, 0.96) 100%);
+  --card-bg-solid: #17101c;
+  --card-border: rgba(244, 63, 94, 0.17);
+  --card-hover-border: rgba(251, 113, 133, 0.44);
+  --surface-elevated: #211629;
+  --pill-bg: rgba(255, 255, 255, 0.05);
+  --pill-active: rgba(244, 63, 94, 0.18);
+  --text: #f9eff3;
+  --text-muted: #a18f9c;
+  --accent: #fb7185;
+  --accent-strong: #f43f5e;
+  --accent-fg: #1b050b;
+  --accent-soft: rgba(244, 63, 94, 0.16);
+  --accent-glow: rgba(244, 63, 94, 0.36);
+  --solid-bg: #0d0b10;
+  --radius: 10px;
+  --shadow-card: 0 10px 26px -14px rgba(0, 0, 0, 0.72);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: var(--solid-bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.aether-shell {
+  background: var(--app-bg);
+}
+
+.aether-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  transition: border-color 150ms cubic-bezier(0.2, 0.8, 0.2, 1), transform 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.aether-card-hover:hover {
+  border-color: var(--card-hover-border);
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Barres de défilement discrètes harmonisées aux thèmes */
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--card-hover-border);
+}
+
+/* Zero-Overhead UI : fenêtre masquée → plus aucune animation CSS. */
+:root[data-hidden="true"] *,
+:root[data-hidden="true"] *::before,
+:root[data-hidden="true"] *::after {
+  animation-play-state: paused !important;
+  transition: none !important;
+}

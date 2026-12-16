@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-scan-temp-files"
+description = "Enables the scan_temp_files command without any pre-configured scope."
+commands.allow = ["scan_temp_files"]
+
+[[permission]]
+identifier = "deny-scan-temp-files"
+description = "Denies the scan_temp_files command without any pre-configured scope."
+commands.deny = ["scan_temp_files"]

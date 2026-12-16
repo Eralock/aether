@@ -1,0 +1,88 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Aether",
+  "version": "0.2.0",
+  "identifier": "com.aether.companion",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Aether",
+        "url": "index.html",
+        "width": 1160,
+        "height": 740,
+        "minWidth": 820,
+        "minHeight": 560,
+        "decorations": false,
+        "transparent": true,
+        "visible": false,
+        "center": true,
+        "resizable": true
+      },
+      {
+        "label": "hud",
+        "title": "Aether HUD",
+        "url": "hud.html",
+        "width": 940,
+        "height": 52,
+        "decorations": false,
+        "transparent": true,
+        "visible": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "focusable": false,
+        "shadow": false,
+        "resizable": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": ["nsis", "msi"],
+    "shortDescription": "Aether — compagnon PC Windows léger et anti-cheat safe",
+    "longDescription": "Compagnon PC Windows léger, sans élévation UAC et anti-cheat safe : télémétrie Zero-Overhead, purge RAM, audio, automatisation Gamer, Mode Focus et presse-papiers RAM-only.",
+    "publisher": "Aether",
+    "category": "Utility",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["French", "English"]
+      },
+      "wix": {
+        "language": "fr-FR"
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEEzOEQzMjdBODUyN0M4OUUKUldTZXlDZUZlaktOby9VL2FkRUxxR3FpVm1GRGc3N1R3M2lDMm5KdnZOd1hLYmw1WmpZcUF3b2MK",
+      "endpoints": [
+        "https://github.com/Eralock/aether/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

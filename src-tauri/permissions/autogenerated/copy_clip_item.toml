@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-copy-clip-item"
+description = "Enables the copy_clip_item command without any pre-configured scope."
+commands.allow = ["copy_clip_item"]
+
+[[permission]]
+identifier = "deny-copy-clip-item"
+description = "Denies the copy_clip_item command without any pre-configured scope."
+commands.deny = ["copy_clip_item"]

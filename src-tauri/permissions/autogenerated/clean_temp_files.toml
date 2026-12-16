@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-clean-temp-files"
+description = "Enables the clean_temp_files command without any pre-configured scope."
+commands.allow = ["clean_temp_files"]
+
+[[permission]]
+identifier = "deny-clean-temp-files"
+description = "Denies the clean_temp_files command without any pre-configured scope."
+commands.deny = ["clean_temp_files"]

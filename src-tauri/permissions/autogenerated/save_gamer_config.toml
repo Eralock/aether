@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-save-gamer-config"
+description = "Enables the save_gamer_config command without any pre-configured scope."
+commands.allow = ["save_gamer_config"]
+
+[[permission]]
+identifier = "deny-save-gamer-config"
+description = "Denies the save_gamer_config command without any pre-configured scope."
+commands.deny = ["save_gamer_config"]

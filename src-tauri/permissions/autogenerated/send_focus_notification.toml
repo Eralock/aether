@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-send-focus-notification"
+description = "Enables the send_focus_notification command without any pre-configured scope."
+commands.allow = ["send_focus_notification"]
+
+[[permission]]
+identifier = "deny-send-focus-notification"
+description = "Denies the send_focus_notification command without any pre-configured scope."
+commands.deny = ["send_focus_notification"]
